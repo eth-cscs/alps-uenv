@@ -44,6 +44,7 @@ paraview:
   - lz4
   - conduit
   - adios2 +python +hdf5 +libcatalyst ~mgard
+  - gdal +netcdf+python+hdf5
 
   # multithreading
   - tbb

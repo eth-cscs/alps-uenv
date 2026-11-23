@@ -88,6 +88,7 @@ cmake                                                       \
     -DPARAVIEW_ENABLE_RAYTRACING:BOOL=ON                    \
     -DPARAVIEW_ENABLE_CATALYST=ON                           \
     -DPARAVIEW_ENABLE_WEB:BOOL=OFF                          \
+    -DPARAVIEW_ENABLE_GDAL=ON                               \
     -DPARAVIEW_ENABLE_ADIOS2=ON                             \
     -DPARAVIEW_ENABLE_FIDES:BOOL=ON                         \
     -DPARAVIEW_ENABLE_VISITBRIDGE:BOOL=ON                   \
