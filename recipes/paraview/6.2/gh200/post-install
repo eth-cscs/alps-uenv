@@ -10,10 +10,6 @@ function SECTION() {
 }
 
 # =====================================
-SECTION "environment variables"
-printenv
-
-# =====================================
 SECTION "set vars we need frequently"
 RECIPE_BUILD={{ env.build }}
 RECIPE=${RECIPE_BUILD}/store/meta/recipe
