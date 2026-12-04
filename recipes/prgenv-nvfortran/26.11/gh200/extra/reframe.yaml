@@ -5,6 +5,9 @@ default:
     - nvhpc
     - openmp
     - osu-micro-benchmarks
+    - nccl
+    - nccl-tests
+    - cuda-fortran
     - prgenv
     - serial
   cc: mpicc
