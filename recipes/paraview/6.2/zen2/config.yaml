@@ -6,6 +6,6 @@ spack:
   commit: releases/v1.2
   packages:
     repo: https://github.com/spack/spack-packages.git
-    commit: 5f57bb40153eb5ac1be793a352613d94ef549965
+    commit: 254d8b503835f5924dca99b554f3a70497172a03
 description: ParaView for Alps Zen2 clusters using OSMesa (Off Screen Mesa)
 default-view: default
