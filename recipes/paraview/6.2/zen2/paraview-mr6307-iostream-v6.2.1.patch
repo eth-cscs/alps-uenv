@@ -1,0 +1,12 @@
+diff --git a/Remoting/Core/vtkRemotingCoreConfiguration.cxx b/Remoting/Core/vtkRemotingCoreConfiguration.cxx
+index 67e43a3..051ac06 100644
+--- a/Remoting/Core/vtkRemotingCoreConfiguration.cxx
++++ b/Remoting/Core/vtkRemotingCoreConfiguration.cxx
+@@ -11,6 +11,7 @@
+ #include "vtkStringFormatter.h"
+ #include "vtkStringScanner.h"
+
++#include <iostream>
+ // #include <iostream>
+ #include <vtk_cli11.h>
+ #include <vtksys/SystemInformation.hxx>
