@@ -10,10 +10,6 @@ function SECTION() {
 }
 
 # =====================================
-SECTION "environment variables"
-printenv
-
-# =====================================
 SECTION "set vars we need frequently"
 RECIPE_BUILD={{ env.build }}
 RECIPE=${RECIPE_BUILD}/store/meta/recipe
@@ -67,6 +63,10 @@ patch -p 1 -d $PARAVIEW_SRC_DIR/VTK <<-'EOF'
    endif()
 EOF
 
+# https://gitlab.kitware.com/paraview/paraview/-/merge_requests/8075
+echo "Patching iostream includes..."
+patch -p1 -d $PARAVIEW_SRC_DIR < ${RECIPE}/paraview-mr6307-iostream-v6.2.1.patch
+
 # =====================================
 SECTION "configure paraview build..."
 
@@ -87,6 +87,7 @@ cmake                                                       \
     -DPARAVIEW_ENABLE_RAYTRACING:BOOL=ON                    \
     -DPARAVIEW_ENABLE_CATALYST=ON                           \
     -DPARAVIEW_ENABLE_WEB:BOOL=OFF                          \
+    -DPARAVIEW_ENABLE_GDAL=ON                               \
     -DPARAVIEW_ENABLE_ADIOS2=ON                             \
     -DPARAVIEW_ENABLE_FIDES:BOOL=ON                         \
     -DPARAVIEW_ENABLE_VISITBRIDGE:BOOL=ON                   \
