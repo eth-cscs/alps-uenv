@@ -91,7 +91,8 @@ paraview:
   - viskores +64bitids +tbb +vtktypes
 
   # climate/weather
-  - cdi
+  - cdi +eccodes +netcdf
+  - gdal +python +hdf5 +netcdf
 
   # python
   - python
